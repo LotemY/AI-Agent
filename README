@@ -1,0 +1,20 @@
+# 🤖 AI Research Agent
+
+An autonomous AI agent that takes a research goal, searches the web, reads pages, and produces a full markdown report — all on its own.
+
+Built with Python and Claude's API using a tool-use agent loop.
+
+---
+
+## 🎯 What it does
+
+You give it a goal:
+> "Research the latest trends in AI agents and write a summary report"
+
+It will:
+1. Break the goal into search queries
+2. Search the web for relevant sources
+3. Read the most relevant pages
+4. Write a full markdown report and save it
+
+All autonomously — no human input after the initial goal.
